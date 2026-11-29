@@ -1,3 +1,20 @@
+> [!WARNING]
+> **This firmware is retired. We no longer develop it.**
+>
+> The XIAO nRF54L15 and XIAO nRF54LM20A are supported by the universal firmware,
+> [Firmware_Unified](https://github.com/OpenDisplay/Firmware_Unified) 3.x (`targets/nordic-zephyr/`).
+>
+> - **Releases:** [Firmware_Unified releases](https://github.com/OpenDisplay/Firmware_Unified/releases)
+>   (`opendisplay-xiao_nrf54l15-*` and `opendisplay-xiao_nrf54lm20a-*`).
+> - **Issues and pull requests:** open them on [Firmware_Unified](https://github.com/OpenDisplay/Firmware_Unified/issues), not here.
+> - **Moving a device to 3.x:** follow [Upgrading to 3.0 → nRF54L15 / nRF54LM20A](https://github.com/OpenDisplay/Firmware_Unified/blob/main/docs/UPGRADING.md#nrf54l15--nrf54lm20a).
+>   The SMP update from 1.1.x is not tested yet, and 1.1.x settings may not carry over, so plan to
+>   configure the device again. Channel Sounding is `device_flags` bit 7 (`0x80`) on 3.x, not bit 5.
+> - **Not tested yet on 3.x:** the panel drive path on both nRF54 boards builds but has not run on
+>   hardware. See the [hardware verification checklist](https://github.com/OpenDisplay/Firmware_Unified/blob/main/docs/HARDWARE_VERIFICATION_CHECKLIST.md).
+>
+> The content below is kept for reference.
+
 # OpenDisplay — nRF54 (XIAO nRF54L15)
 
 Bluetooth LE ePaper firmware built with **nRF Connect SDK (NCS) + west** and **bb_epaper**.
